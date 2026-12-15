@@ -6,12 +6,37 @@
   // Add a new reel here after putting its MP4 in videos/ and its poster in posters/.
   const VIDEOS = [
     {
+      id: 'dino1',
+      title: 'Dawn of the Dinosaurs (Part 1)',
+      hook: 'A huge disaster kills almost everything. Then small runners take over.',
+      topic: 'Dinosaurs',
+      accent: '#9be564',
+      badge: 'New',
+      date: '2026-12-15T14:00:00',
+      duration: 60.0,
+      durationLabel: '1:00',
+      scenes: 13,
+      width: 1080,
+      height: 1920,
+      fps: 6,
+      sizeLabel: '27.6 MB',
+      voice: 'af_heart · Kokoro TTS',
+      voiceShort: 'af_heart',
+      file: 'videos/dino_part1.mp4',
+      poster: 'posters/dino1.jpg',
+      description:
+        'Part 1 of 5. The Triassic world, 252 to 201 million years ago: after a huge extinction, the first small dinosaurs appear, spread across Pangaea and survive the volcano disaster. Thirteen low-resolution pixel-art scenes, exactly 360 frames at 6 fps, a calm female voice and a slow, soft pulse score.',
+      tags: ['Dinosaurs', 'Science', 'History', 'Pixel Art', 'Part 1', '60s'],
+      caption:
+        'Dawn of the dinosaurs, part 1 of 5. 252 million years ago a huge disaster kills most life on Earth. Then the first small dinosaurs appear and spread across Pangaea. Send this to a friend who loves dinosaurs! #Dinosaurs #Dino #Science #History #PixelArt',
+    },
+    {
       id: 'space',
       title: 'Space Travel in 33 Seconds',
       hook: 'A tiny beeping ball starts the space age.',
       topic: 'Space',
       accent: '#8fd3ff',
-      badge: 'New',
+      badge: 'Space reel',
       date: '2026-12-15T12:00:00',
       duration: 33.333,
       durationLabel: '0:33',
