@@ -6,12 +6,37 @@
   // Add a new reel here after putting its MP4 in videos/ and its poster in posters/.
   const VIDEOS = [
     {
+      id: 'hqtest',
+      title: 'Cartoon Dinosaurs (HQ Test)',
+      hook: 'Real cartoon art, sharp, with moving slides.',
+      topic: 'Dinosaurs',
+      accent: '#8fd3ff',
+      badge: 'New',
+      date: '2026-12-15T18:00:00',
+      duration: 10.0,
+      durationLabel: '0:10',
+      scenes: 4,
+      width: 1080,
+      height: 1920,
+      fps: 30,
+      sizeLabel: '7.4 MB',
+      voice: 'af_heart · Kokoro TTS',
+      voiceShort: 'af_heart',
+      file: 'videos/hqtest.mp4',
+      poster: 'posters/hqtest.jpg',
+      description:
+        'A 10-second test of the new high-quality style: real cartoon clipart from Openclipart (public domain), not pixelated, on a clean sky background. Four scenes (Stegosaurus, Tyrannosaurus rex, Triceratops and a send CTA) with smooth zoom, pan and tilt motion at 30 fps under fixed sharp titles, a female voice and a slow pulse score.',
+      tags: ['Dinosaurs', 'Cartoon', 'Test', 'HQ', '10s'],
+      caption:
+        'Cartoon dinosaur test: Stegosaurus, Tyrannosaurus rex and Triceratops in sharp cartoon art. Send this to a friend who loves dinosaurs! #Dinosaurs #Cartoon #Dino #Science',
+    },
+    {
       id: 'dino2',
       title: 'The Giants (Part 2)',
       hook: 'Long-necked plant eaters grow as tall as buildings.',
       topic: 'Dinosaurs',
       accent: '#9be564',
-      badge: 'New',
+      badge: 'Part 2',
       date: '2026-12-15T16:00:00',
       duration: 60.0,
       durationLabel: '1:00',
