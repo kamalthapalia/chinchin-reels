@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chinchin Reels — Video Dashboard</title>
+    <meta
+      name="description"
+      content="Watch and download every generated vertical reel: World War II in 40 seconds, inflation explained in 19 seconds, and new videos as they are made."
+    />
+    <meta name="theme-color" content="#0b0e15" />
+    <meta property="og:title" content="Chinchin Reels — Video Dashboard" />
+    <meta property="og:description" content="Every generated reel in one place. Watch, download and copy the posting caption." />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23f2c14e'/%3E%3Cpath d='M25 18l22 14-22 14z' fill='%2315120a'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#library">Skip to video library</a>
+
+    <header class="site-header" id="top">
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="Chinchin Reels, back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+              <path d="M8.5 5.5 19 12 8.5 18.5v-13Z" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">CHINCHIN REELS</span>
+            <span class="brand-sub">Video dashboard</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+          <a class="nav-link is-active" href="#library">Library</a>
+          <a class="nav-link nav-about" href="#about">About</a>
+          <a
+            class="nav-link nav-ext"
+            href="https://github.com/kamalthapalia/chinchin-reels"
+            target="_blank"
+            rel="noopener"
+          >
+            Source <span aria-hidden="true">↗</span>
+          </a>
+          <span class="live-pill" title="This dashboard is live on GitHub Pages">
+            <span class="live-dot" aria-hidden="true"></span> Live
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Reel library · <span id="hero-count">02</span> videos</p>
+          <h1 class="hero-title" id="hero-title">Every reel.<br /><span class="accent">One place.</span></h1>
+          <p class="hero-lead">
+            Free, fast vertical videos made with Remotion, generated pixel art and Kokoro voice.
+            Watch them here, or download the MP4 for posting.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="hero-play" type="button">
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M4.5 2.5 13 8l-8.5 5.5v-11Z" /></svg>
+              <span>Play latest reel</span>
+            </button>
+            <a class="btn btn-ghost" href="#library">Browse library <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <aside class="spotlight" aria-label="Latest release">
+          <button class="spotlight-poster" id="latest-play" type="button" aria-label="Play latest reel">
+            <img id="latest-poster" src="posters/ww2.jpg" alt="" width="540" height="960" />
+            <span class="spotlight-shade" aria-hidden="true"></span>
+            <span class="spotlight-tag" id="latest-tag">New</span>
+            <span class="spotlight-play" aria-hidden="true">
+              <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M4.5 2.5 13 8l-8.5 5.5v-11Z" /></svg>
+            </span>
+          </button>
+          <div class="spotlight-body">
+            <p class="mini-label">Latest release</p>
+            <p class="spotlight-title" id="latest-title">World War II in 40 Seconds</p>
+            <p class="spotlight-meta" id="latest-meta">History · 0:40 · 10 scenes</p>
+            <p class="spotlight-hook" id="latest-hook">World War Two starts with a lie.</p>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Stats -->
+      <section class="shell stats" aria-label="Library statistics">
+        <div class="stat">
+          <p class="stat-label">Reels generated</p>
+          <p class="stat-value" id="stat-count">02</p>
+          <p class="stat-sub">Every generated video</p>
+        </div>
+        <div class="stat">
+          <p class="stat-label">Total runtime</p>
+          <p class="stat-value" id="stat-runtime">0:59</p>
+          <p class="stat-sub" id="stat-runtime-sub">58.8 seconds of video</p>
+        </div>
+        <div class="stat">
+          <p class="stat-label">Output format</p>
+          <p class="stat-value">9:16</p>
+          <p class="stat-sub">1080×1920 · 30 fps</p>
+        </div>
+        <div class="stat">
+          <p class="stat-label">Narration</p>
+          <p class="stat-value stat-value-sm">am_puck</p>
+          <p class="stat-sub">Kokoro TTS · original audio</p>
+        </div>
+      </section>
+
+      <!-- Library -->
+      <section class="shell library" id="library" aria-labelledby="library-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The library</p>
+            <h2 id="library-title">All generated videos</h2>
+          </div>
+          <p class="section-note" id="result-count" role="status" aria-live="polite">Loading reels…</p>
+        </div>
+
+        <div class="controls" role="search" aria-label="Search and filter reels">
+          <label class="search-wrap" for="search-input">
+            <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="8.5" cy="8.5" r="5.5" />
+              <path d="m13 13 4 4" />
+            </svg>
+            <input id="search-input" type="search" placeholder="Search titles, topics or tags…" autocomplete="off" />
+          </label>
+
+          <div class="chip-row" id="topic-chips" role="group" aria-label="Filter by topic"></div>
+
+          <label class="sort-wrap" for="sort-select">
+            <span>Sort</span>
+            <select id="sort-select">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="longest">Longest first</option>
+              <option value="shortest">Shortest first</option>
+              <option value="az">Title A–Z</option>
+            </select>
+          </label>
+
+          <button class="clear-btn" id="clear-filters" type="button" hidden>Clear</button>
+        </div>
+
+        <div class="reel-grid" id="reel-grid"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="m15.5 15.5 5 5" />
+            </svg>
+          </span>
+          <h3>No reels match that search.</h3>
+          <p>Try a different topic, or clear the filters to see the full library.</p>
+          <button class="btn btn-primary" id="empty-clear" type="button">Clear filters</button>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="shell about" id="about" aria-labelledby="about-title">
+        <div class="about-panel">
+          <div class="about-head">
+            <div>
+              <p class="eyebrow">About this dashboard</p>
+              <h2 id="about-title">Small studio. Real videos.</h2>
+            </div>
+            <p>
+              Every reel here comes from the same free pipeline: Remotion for motion, generated pixel art for slides,
+              Kokoro for voice and a synthesized score. New reels are added to this page as they are rendered.
+            </p>
+          </div>
+          <div class="about-grid">
+            <div class="about-item">
+              <span class="about-num">01</span>
+              <h3>Pixel-art scenes</h3>
+              <p>Each story beat gets its own generated scene, title and date, then moves like a tiny projector reel.</p>
+            </div>
+            <div class="about-item">
+              <span class="about-num">02</span>
+              <h3>Voice with feeling</h3>
+              <p>Punctuation, pauses, pace and pitch changes shape the narration. Captions type out in step with the voice.</p>
+            </div>
+            <div class="about-item">
+              <span class="about-num">03</span>
+              <h3>Ready to post</h3>
+              <p>Every reel is a vertical 1080×1920 MP4. Watch it here, download it, or copy the posting caption for the feed.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p><strong>Chinchin Reels</strong> · Built with Remotion, Kokoro ONNX and Python. Hosted on GitHub Pages.</p>
+        <p class="footer-links">
+          <a href="#library">Library</a>
+          <a href="#about">About</a>
+          <a href="https://github.com/kamalthapalia/chinchin-reels" target="_blank" rel="noopener">GitHub repo <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Player modal -->
+    <div class="modal" id="player-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close player">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="m5 5 10 10M15 5 5 15" />
+          </svg>
+        </button>
+
+        <div class="modal-stage">
+          <video id="modal-video" controls playsinline preload="metadata"></video>
+        </div>
+
+        <div class="modal-info">
+          <p class="modal-kicker" id="modal-kicker"></p>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-hook" id="modal-hook"></p>
+          <p class="modal-desc" id="modal-desc"></p>
+          <dl class="modal-meta" id="modal-meta"></dl>
+          <div class="tag-row" id="modal-tags"></div>
+
+          <div class="caption-box">
+            <div class="caption-box-head">
+              <span class="mini-label">Posting caption</span>
+              <button class="copy-btn" id="copy-caption" type="button">Copy caption</button>
+            </div>
+            <p id="modal-caption"></p>
+          </div>
+
+          <div class="modal-actions">
+            <a class="btn btn-primary" id="modal-download" href="#" download>
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 2v8m0 0 3-3m-3 3L5 7M2.5 12.5h11" />
+              </svg>
+              <span>Download MP4</span>
+            </a>
+            <div class="modal-nav">
+              <button class="btn btn-ghost btn-nav" id="modal-prev" type="button"><span aria-hidden="true">←</span> Prev</button>
+              <button class="btn btn-ghost btn-nav" id="modal-next" type="button">Next <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <noscript>
+      <div class="noscript-note">
+        This dashboard uses JavaScript to list the videos. You can still open the files directly:
+        <a href="videos/ww2_reel.mp4">World War II reel</a> and
+        <a href="videos/inflation_reel.mp4">Inflation reel</a>.
+      </div>
+    </noscript>
+  </body>
+</html>
