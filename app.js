@@ -6,12 +6,37 @@
   // Add a new reel here after putting its MP4 in videos/ and its poster in posters/.
   const VIDEOS = [
     {
+      id: 'space',
+      title: 'Space Travel in 33 Seconds',
+      hook: 'A tiny beeping ball starts the space age.',
+      topic: 'Space',
+      accent: '#8fd3ff',
+      badge: 'New',
+      date: '2026-12-15T12:00:00',
+      duration: 33.333,
+      durationLabel: '0:33',
+      scenes: 7,
+      width: 1080,
+      height: 1920,
+      fps: 6,
+      sizeLabel: '13.0 MB',
+      voice: 'af_heart · Kokoro TTS',
+      voiceShort: 'af_heart',
+      file: 'videos/space_reel.mp4',
+      poster: 'posters/space.jpg',
+      description:
+        'Seven chunky low-resolution pixel-art scenes, from Sputnik to the Moon, the space station and Mars rovers. Exactly 200 frames at 6 fps, a calm female voice, typewriter captions and a slow, soft pulse score.',
+      tags: ['Space', 'History', 'Pixel Art', 'Explainer', '33s'],
+      caption:
+        'Space travel in 33 seconds. From Sputnik to the Moon, the space station and Mars rovers, here is how we left Earth. Send this to a friend who loves space! #Space #SpaceTravel #History #HistoryTok #PixelArt',
+    },
+    {
       id: 'ww2',
       title: 'World War II in 40 Seconds',
       hook: 'World War Two starts with a lie.',
       topic: 'History',
       accent: '#f2c14e',
-      badge: 'New',
+      badge: 'WW2 reel',
       date: '2026-12-15T10:00:00',
       duration: 40.0,
       durationLabel: '0:40',
