@@ -17,6 +17,7 @@ Static dashboard for every generated vertical reel. No build step, no framework,
 
 Current reels:
 
+- **The Giants (Part 2)** — `videos/dino_part2.mp4` (60.0 s, 360 frames, 6 fps, 27.4 MB, moving slides)
 - **Dawn of the Dinosaurs (Part 1)** — `videos/dino_part1.mp4` (60.0 s, 360 frames, 6 fps, 27.6 MB)
 - **Space Travel in 33 Seconds** — `videos/space_reel.mp4` (33.3 s, 200 frames, 6 fps, 13.0 MB)
 - **World War II in 40 Seconds** — `videos/ww2_reel.mp4` (40.0 s, 53.6 MB)

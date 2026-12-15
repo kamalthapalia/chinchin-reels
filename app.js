@@ -6,12 +6,37 @@
   // Add a new reel here after putting its MP4 in videos/ and its poster in posters/.
   const VIDEOS = [
     {
+      id: 'dino2',
+      title: 'The Giants (Part 2)',
+      hook: 'Long-necked plant eaters grow as tall as buildings.',
+      topic: 'Dinosaurs',
+      accent: '#9be564',
+      badge: 'New',
+      date: '2026-12-15T16:00:00',
+      duration: 60.0,
+      durationLabel: '1:00',
+      scenes: 13,
+      width: 1080,
+      height: 1920,
+      fps: 6,
+      sizeLabel: '27.4 MB',
+      voice: 'af_heart · Kokoro TTS',
+      voiceShort: 'af_heart',
+      file: 'videos/dino_part2.mp4',
+      poster: 'posters/dino2.jpg',
+      description:
+        'Part 2 of 5. The Jurassic world, 201 to 145 million years ago: warm wet forests, Brachiosaurus, Diplodocus, Stegosaurus and Allosaurus, eggs, rivers, footprints and splitting land. Thirteen low-resolution pixel-art scenes that zoom, pan and tilt under fixed titles, exactly 360 frames at 6 fps, a calm female voice and a slow, soft pulse score.',
+      tags: ['Dinosaurs', 'Science', 'History', 'Pixel Art', 'Part 2', '60s'],
+      caption:
+        'The giants of the Jurassic, part 2 of 5. 201 million years ago the world turns warm and wet, and long-necked dinosaurs grow as tall as buildings. Meet Brachiosaurus, Diplodocus, Stegosaurus and Allosaurus. Send this to a friend who loves dinosaurs! #Dinosaurs #Dino #Science #History #PixelArt',
+    },
+    {
       id: 'dino1',
       title: 'Dawn of the Dinosaurs (Part 1)',
       hook: 'A huge disaster kills almost everything. Then small runners take over.',
       topic: 'Dinosaurs',
       accent: '#9be564',
-      badge: 'New',
+      badge: 'Part 1',
       date: '2026-12-15T14:00:00',
       duration: 60.0,
       durationLabel: '1:00',
